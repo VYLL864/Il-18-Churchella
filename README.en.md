@@ -38,6 +38,10 @@ The aircraft is available from the [GitHub Releases page](https://github.com/VYL
 
 Changelogs are also published on the Releases page.
 
+## Flight manual
+
+[Download the English Il-18 flight manual (PDF)](docs/Il-18_Churchella_Flight_Manual_EN.pdf)
+
 ## Technical information and system requirements
 
 The aircraft is designed for X-Plane 12.

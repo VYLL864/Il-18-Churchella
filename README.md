@@ -1,3 +1,5 @@
+**Русский** | [English](README.en.md)
+
 # [Churchella team](https://vk.ru/churchellateam)
 
 ## << Ильюшин Ил-18 для X-Plane 12 >>

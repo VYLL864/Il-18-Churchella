@@ -2,7 +2,7 @@
 
 ## << Ильюшин Ил-18 для X-Plane 12 >>
 
-### << Релиз запланирован на декабрь 2026 года >>
+### << Версия 1.0.0 от 25 декабря 2026 года >>
 
 #### Модель бесплатная.
 
@@ -29,7 +29,10 @@
 
 ## Установка
 
-После выхода модели скачать её можно будет [в релизах репозитория](https://github.com/VYLL864/Il-18-Churchella/releases).
+Скачать модель можно [в релизах репозитория](https://github.com/VYLL864/Il-18-Churchella/releases).
+
+- [Google Drive — для иностранных пользователей](https://drive.google.com/file/d/16c8d6zTkhxd-TGQqehXhLNsPFtoc2c7n/view?usp=sharing)
+- [Облако Mail.ru — для российских пользователей](https://cloud.mail.ru/public/webe/xqGQ9m9cY)
 
 Там же будут размещены списки изменений (change log).
 

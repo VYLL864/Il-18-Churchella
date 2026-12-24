@@ -1,0 +1,46 @@
+name: Create Il-18 v1.0.0 release
+on:
+  push:
+    branches:
+      - automation/il18-v1-release
+    paths:
+      - .github/workflows/create-il18-release.yml
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.event.head_commit.message == 'Automate Il-18 v1.0.0 release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Create release for the private repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GH_REPO" = 'VYLL864/Il-18-Churchella'
+          test "$(gh api "repos/$GH_REPO" --jq .private)" = 'true'
+          if gh release view v1.0.0 --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo 'Release v1.0.0 already exists; no changes made.'
+            exit 0
+          fi
+          cat > "$RUNNER_TEMP/il18-release-notes.md" <<'EOF'
+          ## Ильюшин Ил-18 для X-Plane 12
+
+          Первый релиз бесплатной модели Ил-18 от Churchella team.
+
+          ### Скачать / Download
+
+          - **Облако Mail.ru (зеркало для российских пользователей):** [IL18.zip](https://cloud.mail.ru/public/webe/xqGQ9m9cY)
+
+          ## Ilyushin Il-18 for X-Plane 12
+
+          Initial release of the free Il-18 model by Churchella team.
+
+          - **Mail.ru Cloud download mirror:** [IL18.zip](https://cloud.mail.ru/public/webe/xqGQ9m9cY)
+
+          For X-Plane 12.
+          EOF
+          gh release create v1.0.0 --repo "$GH_REPO" --target c3f11010144f46ccd62e3021ff155a88cc50c1af --title 'Il-18 for X-Plane 12 — v1.0.0' --notes-file "$RUNNER_TEMP/il18-release-notes.md"

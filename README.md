@@ -56,6 +56,7 @@
 
 - [Поддержать через ВТБ](https://vtb.paymo.ru/collect-money/?transaction=304d2dea-92c7-476f-b97e-8848c8d19735)
 - Перевод на карту ВТБ: `2200 2459 3738 8341`
+- USDT (TRC20): `TK3gSowPQHZCRCrQcxzXJ6KYTZ2drKXf5W`
 
 <img src="assets/donation-qr.webp" alt="QR-код для поддержки проекта" width="240">
 

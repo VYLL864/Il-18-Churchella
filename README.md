@@ -60,7 +60,9 @@
 - Перевод на карту ВТБ: `2200 2459 3738 8341`
 - USDT (TRC20): `TK3gSowPQHZCRCrQcxzXJ6KYTZ2drKXf5W`
 
-<img src="assets/donation-qr.webp" alt="QR-код для поддержки проекта" width="240">
+| ВТБ | USDT (TRC20) |
+| :---: | :---: |
+| <img src="assets/donation-qr.webp" alt="QR-код ВТБ" width="240"> | <img src="assets/usdt-trc20-qr.webp" alt="QR-код кошелька USDT (TRC20)" width="240"> |
 
 Спасибо за поддержку Churchella team!
 

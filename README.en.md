@@ -60,7 +60,9 @@ The Il-18 for X-Plane 12 is freeware. If you enjoy our work and would like to su
 - VTB card transfer: `2200 2459 3738 8341`
 - USDT (TRC20): `TK3gSowPQHZCRCrQcxzXJ6KYTZ2drKXf5W`
 
-<img src="assets/donation-qr.webp" alt="QR code for supporting the project" width="240">
+| VTB | USDT (TRC20) |
+| :---: | :---: |
+| <img src="assets/donation-qr.webp" alt="VTB donation QR code" width="240"> | <img src="assets/usdt-trc20-qr.webp" alt="USDT (TRC20) wallet QR code" width="240"> |
 
 Thank you for supporting Churchella team!
 
